@@ -1,2 +1,2 @@
-# Script-
-Idk
+Gg
+
